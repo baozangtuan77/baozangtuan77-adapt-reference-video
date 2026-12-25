@@ -1,0 +1,4 @@
+interface:
+  display_name: "对标视频复刻"
+  short_description: "用本人素材做内容复刻、剪辑复刻或完整复刻，按模式策划、试剪与验收"
+  default_prompt: "用 $adapt-reference-video 看这条对标，用我们的真实素材做一版。先让我看复刻方案，确认后再剪。"

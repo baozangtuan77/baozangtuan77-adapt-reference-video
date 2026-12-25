@@ -1,0 +1,11 @@
+*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/SKILL.md
+!/agents/
+!/agents/openai.yaml
+!/references/
+!/references/examples.md
+!/scripts/
+!/scripts/sample_frames.py
