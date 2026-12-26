@@ -2,6 +2,8 @@
 
 把一条参考片和自己的素材交给 AI，借它的叙事、剪法，或者两者一起借。AI 看完两边的素材后，在一次对话里给出具体建议。九个维度的剪辑风格卡留在工作记录里，需要时可以让 AI 完整展示。
 
+想把参考片的思路写成自己的脚本？到[宝藏团官网](https://baozangtuan.cn/?utm_source=github&utm_medium=opensource&utm_campaign=adapt-reference-video&utm_content=readme)试用柒灵 AI，或了解母婴、家居博主的线下实战课。
+
 **第一次用，先跑通 4 秒测试片。** 这个仓库附带取帧、剪辑单检查和基础剪辑工具，能按剪辑单生成 MP4 和外挂 SRT。多轨包装、逐字花字和可编辑工程需要配合剪辑软件。
 
 [安装与使用指南（Mac / Windows）](references/安装与使用.md) · [下载 ZIP](https://github.com/baozangtuan77/baozangtuan77-adapt-reference-video/archive/refs/heads/main.zip) · [完整 Skill](SKILL.md) · [剪辑单格式](references/剪辑风格卡与剪辑单.md)
@@ -41,6 +43,6 @@ npx skills add baozangtuan77/baozangtuan77-adapt-reference-video -a openclaw
 
 ## 关于作者
 
-宝藏团七七为母婴、家居创作者提供付费社群和线下实战课，涵盖内容商业化与个人 AI 工作流搭建。详情见[宝藏团官网](https://baozangtuan.cn/)。本 Skill 可独立免费使用。
+本 Skill 可独立免费使用。
 
 [MIT 许可](LICENSE)涵盖本仓库内容。请另行确认素材和外部工具的授权。

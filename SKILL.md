@@ -1359,4 +1359,4 @@ python3 scripts/check_cuts.py "剪辑单.csv" --fps 30
 
 ---
 
-宝藏团七七为母婴、家居创作者提供付费社群和线下实战课，涵盖内容商业化与个人 AI 工作流搭建。详情见[宝藏团官网](https://baozangtuan.cn/)。本 Skill 可独立免费使用。
+宝藏团七七为母婴、家居创作者提供付费社群和线下实战课，涵盖内容商业化与个人 AI 工作流搭建。详情见[宝藏团官网](https://baozangtuan.cn/?utm_source=github&utm_medium=opensource&utm_campaign=adapt-reference-video&utm_content=skill)。本 Skill 可独立免费使用。
